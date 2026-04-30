@@ -17,7 +17,7 @@
     "description": {
       "type": "text"
     },
-    "hero": {
+    "sections": {
       "type": "dynamiczone",
       "components": [
         "layout.hero-section"
