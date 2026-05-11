@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shades",
+  "info": {
+    "singularName": "shade",
+    "pluralName": "shades",
+    "displayName": "Shade"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "hex_color": {
+      "type": "string"
+    },
+    "stock": {
+      "type": "integer"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "sku": {
+      "type": "string"
+    },
+    "is_active": {
+      "type": "boolean"
+    },
+    "product": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::product.product",
+      "inversedBy": "shades"
+    },
+    "reviews": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::review.review",
+      "mappedBy": "shade"
+    }
+  }
+}
